@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Stock Market Price Prediction System
+    </title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+====================================================== -->
+
+<header>
+
+    <h1>
+        📈 Stock Market Price Prediction System
+    </h1>
+
+    <p>
+        Predict future stock prices using Machine Learning
+    </p>
+
+</header>
+
+
+<!-- =====================================================
+     NAVIGATION
+====================================================== -->
+
+<nav class="navbar">
+
+    <a href="{{ url_for('home') }}">
+        Home
+    </a>
+
+    <a href="{{ url_for('predict') }}">
+        Predict
+    </a>
+
+</nav>
+
+
+<!-- =====================================================
+     MAIN CONTENT
+====================================================== -->
+
+<main class="container">
+
+
+    <!-- =================================================
+         WELCOME CARD
+    ================================================== -->
+
+    <div class="card">
+
+        <h2>
+            Welcome
+        </h2>
+
+        <p>
+            Stock Market Price Prediction System is a
+            Machine Learning based application that helps
+            users analyze stock prices and predict future
+            market trends.
+        </p>
+
+        <br>
+
+        <a
+            href="{{ url_for('predict') }}"
+            class="btn"
+        >
+            Start Prediction
+        </a>
+
+    </div>
+
+
+    <!-- =================================================
+         FEATURES CARD
+    ================================================== -->
+
+    <div class="card">
+
+        <h2>
+            Features
+        </h2>
+
+        <ul>
+
+            <li>
+                📊 Stock Price Prediction
+            </li>
+
+            <li>
+                🤖 Machine Learning Model
+            </li>
+
+            <li>
+                📈 Market Trend Analysis
+            </li>
+
+            <li>
+                🔍 Stock Data Analysis
+            </li>
+
+            <li>
+                ⚡ Fast Prediction Result
+            </li>
+
+        </ul>
+
+    </div>
+
+
+    <!-- =================================================
+         HOW SYSTEM WORKS
+    ================================================== -->
+
+    <div class="card">
+
+        <h2>
+            How System Works
+        </h2>
+
+        <p>
+            <strong>1.</strong>
+            User selects a stock symbol or enters
+            manual stock information.
+        </p>
+
+        <p>
+            <strong>2.</strong>
+            System loads the required stock data.
+        </p>
+
+        <p>
+            <strong>3.</strong>
+            Machine Learning model analyzes the
+            selected stock data.
+        </p>
+
+        <p>
+            <strong>4.</strong>
+            System predicts the future stock price.
+        </p>
+
+        <p>
+            <strong>5.</strong>
+            Prediction result is displayed to the user.
+        </p>
+
+    </div>
+
+
+</main>
+
+
+<!-- =====================================================
+     FOOTER
+====================================================== -->
+
+<footer>
+
+    <p>
+        Stock Market Price Prediction System
+    </p>
+
+    <p>
+        Developed using Python, Flask &amp; Machine Learning
+    </p>
+
+</footer>
+
+
+</body>
+
+</html>
+

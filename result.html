@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Prediction Result</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+====================================================== -->
+
+<header>
+
+    <h1>
+        📈 Stock Market Prediction System
+    </h1>
+
+    <p>
+        Prediction Result
+    </p>
+
+</header>
+
+
+<!-- =====================================================
+     NAVIGATION
+====================================================== -->
+
+<nav class="navbar">
+
+    <a href="{{ url_for('home') }}">
+        Home
+    </a>
+
+    <a href="{{ url_for('predict') }}">
+        Predict
+    </a>
+
+</nav>
+
+
+<!-- =====================================================
+     RESULT
+====================================================== -->
+
+<main class="prediction-container">
+
+    <div class="card result-card">
+
+        <h2>
+            ✅ Prediction Result
+        </h2>
+
+
+        <p>
+            <strong>Prediction Type:</strong>
+            {{ prediction_type }}
+        </p>
+
+
+        <p>
+            <strong>Stock Symbol:</strong>
+            {{ stock_name }}
+        </p>
+
+
+        <p>
+            <strong>Current / Input Price:</strong>
+            ₹{{ current_price }}
+        </p>
+
+
+        <p>
+            <strong>Predicted Price:</strong>
+            ₹{{ predicted_price }}
+        </p>
+
+
+        <br>
+
+
+        <a
+            href="{{ url_for('predict') }}"
+            class="btn"
+        >
+            Predict Again
+        </a>
+
+
+        <a
+            href="{{ url_for('home') }}"
+            class="btn"
+        >
+            Go To Home
+        </a>
+
+    </div>
+
+</main>
+
+
+<!-- =====================================================
+     FOOTER
+====================================================== -->
+
+<footer>
+
+    <p>
+        Stock Market Price Prediction System
+    </p>
+
+    <p>
+        Powered by Flask &amp; Machine Learning
+    </p>
+
+</footer>
+
+
+</body>
+
+</html>
+

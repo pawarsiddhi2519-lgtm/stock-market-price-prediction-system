@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Predict Stock Price</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+====================================================== -->
+
+<header>
+
+    <h1>
+        📊 Stock Market Price Prediction System
+    </h1>
+
+    <p>
+        Predict future stock prices using Machine Learning
+    </p>
+
+</header>
+
+
+<!-- =====================================================
+     NAVIGATION
+====================================================== -->
+
+<nav class="navbar">
+
+    <a href="{{ url_for('home') }}">
+        Home
+    </a>
+
+    <a href="{{ url_for('predict') }}">
+        Predict
+    </a>
+
+</nav>
+
+
+<!-- =====================================================
+     MAIN CONTENT
+====================================================== -->
+
+<main class="prediction-container">
+
+
+    <!-- =================================================
+         STOCK SYMBOL PREDICTION
+    ================================================== -->
+
+    <div class="card">
+
+        <h2>
+            📈 Stock Symbol Prediction
+        </h2>
+
+        <p>
+            Select a stock symbol to predict its future price.
+        </p>
+
+
+        <form
+            action="{{ url_for('predict') }}"
+            method="POST"
+        >
+
+
+            <!-- STOCK SYMBOL -->
+
+            <label for="stock_name">
+                Select Stock Symbol
+            </label>
+
+
+            <select
+                id="stock_name"
+                name="stock_name"
+                required
+            >
+
+                <option value="">
+                    -- Select Stock --
+                </option>
+
+                <option value="AAPL">
+                    AAPL - Apple
+                </option>
+
+                <option value="TSLA">
+                    TSLA - Tesla
+                </option>
+
+                <option value="MSFT">
+                    MSFT - Microsoft
+                </option>
+
+            </select>
+
+
+            <br><br>
+
+
+            <!-- SUBMIT -->
+
+            <button type="submit">
+                🔮 Predict Stock Price
+            </button>
+
+
+        </form>
+
+    </div>
+
+
+    <!-- =================================================
+         MANUAL DATA PREDICTION
+    ================================================== -->
+
+    <div class="card">
+
+        <h2>
+            🧮 Manual Stock Data Prediction
+        </h2>
+
+        <p>
+            Enter stock market values to estimate the
+            predicted closing price.
+        </p>
+
+
+        <form
+            action="{{ url_for('manual_predict') }}"
+            method="POST"
+        >
+
+
+            <!-- OPEN PRICE -->
+
+            <label for="open_price">
+                Open Price
+            </label>
+
+            <input
+                type="number"
+                id="open_price"
+                name="open_price"
+                step="any"
+                min="0"
+                placeholder="Example: 240"
+                required
+            >
+
+
+            <!-- HIGH PRICE -->
+
+            <label for="high_price">
+                High Price
+            </label>
+
+            <input
+                type="number"
+                id="high_price"
+                name="high_price"
+                step="any"
+                min="0"
+                placeholder="Example: 245"
+                required
+            >
+
+
+            <!-- LOW PRICE -->
+
+            <label for="low_price">
+                Low Price
+            </label>
+
+            <input
+                type="number"
+                id="low_price"
+                name="low_price"
+                step="any"
+                min="0"
+                placeholder="Example: 238"
+                required
+            >
+
+
+            <!-- TRADING VOLUME -->
+
+            <label for="volume">
+                Trading Volume
+            </label>
+
+            <input
+                type="number"
+                id="volume"
+                name="volume"
+                step="1"
+                min="1"
+                placeholder="Example: 2500000"
+                required
+            >
+
+
+            <!-- SUBMIT -->
+
+            <button type="submit">
+                📊 Predict Closing Price
+            </button>
+
+
+        </form>
+
+    </div>
+
+
+    <!-- =================================================
+         INFORMATION CARD
+    ================================================== -->
+
+    <div class="card">
+
+        <h2>
+            ℹ️ How Prediction Works
+        </h2>
+
+        <p>
+            Select a stock symbol and the system will use
+            historical data from the dataset.
+        </p>
+
+        <p>
+            The selected stock data is processed using a
+            Linear Regression Machine Learning model.
+        </p>
+
+        <p>
+            The system then displays the estimated future
+            stock price.
+        </p>
+
+    </div>
+
+
+</main>
+
+
+<!-- =====================================================
+     FOOTER
+====================================================== -->
+
+<footer>
+
+    <p>
+        Stock Market Price Prediction System
+    </p>
+
+    <p>
+        Powered by Python, Flask &amp; Machine Learning
+    </p>
+
+</footer>
+
+
+</body>
+
+</html>

@@ -1,0 +1,65 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+*.env
+
+# Flask files
+instance/
+.webassets-cache
+
+# Jupyter Notebook files
+.ipynb_checkpoints/
+
+# Machine Learning model files
+*.pkl
+*.joblib
+models/
+
+# Logs
+*.log
+
+# CSV temporary files
+*.tmp
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating System files
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Build files
+build/
+dist/
+
+# Package files
+*.egg-info/
+
+# Testing files
+.pytest_cache/
+.coverage
+
+# Backup files
+*.bak
+*.swp
+
+# Node modules (if frontend tools added)
+node_modules/
+
+# Temporary files
+*.temp
+*.cache

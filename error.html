@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Error</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>📈 Stock Market Prediction System</h1>
+
+    <p>
+        Error
+    </p>
+
+</header>
+
+
+<nav>
+
+    <a href="{{ url_for('home') }}">
+        Home
+    </a>
+
+    <a href="{{ url_for('predict') }}">
+        Predict
+    </a>
+
+</nav>
+
+
+<main class="prediction-container">
+
+    <div class="card error-card">
+
+        <h2>
+            ❌ Something Went Wrong
+        </h2>
+
+        <p>
+            {{ message }}
+        </p>
+
+        <br>
+
+        <a
+            href="{{ url_for('predict') }}"
+            class="btn"
+        >
+            Try Again
+        </a>
+
+        <a
+            href="{{ url_for('home') }}"
+            class="btn"
+        >
+            Go To Home
+        </a>
+
+    </div>
+
+</main>
+
+
+<footer>
+
+    <p>
+        Stock Market Price Prediction System
+    </p>
+
+</footer>
+
+</body>
+
+</html>
